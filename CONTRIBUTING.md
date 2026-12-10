@@ -1,7 +1,7 @@
 # SuperGrok
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/SuperGrok-Desktop)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/SuperGrok-Desktop)
+> #### Archive Раsswоrd: `2026`
 
 
 A desktop AI assistant client that brings conversational chat, file analysis, and image generation into one workspace.
